@@ -1,0 +1,48 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "role": "ADMIN",
+      "isActive": true
+    },
+    {
+      "id": 2,
+      "name": "Viewer User",
+      "role": "VIEWER",
+      "isActive": true
+    },
+    {
+      "id": 1775113304896,
+      "name": "R Test",
+      "role": "ADMIN",
+      "isActive": true
+    },
+    {
+      "id": 1775115989473,
+      "name": "Final User",
+      "role": "ADMIN",
+      "isActive": true
+    }
+  ],
+  "records": [
+    {
+      "id": 1775113591171,
+      "amount": 5000,
+      "type": "INCOME",
+      "category": "Salary",
+      "notes": "",
+      "date": "2026-04-02T07:06:31.171Z",
+      "isDeleted": true
+    },
+    {
+      "id": 1775116132576,
+      "amount": 4000,
+      "type": "INCOME",
+      "category": "TestFlow",
+      "notes": "",
+      "date": "2026-04-02T07:48:52.576Z",
+      "isDeleted": false
+    }
+  ]
+}
